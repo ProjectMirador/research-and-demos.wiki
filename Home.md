@@ -3,7 +3,7 @@
 We keep notes on plugins and proof of concepts here.
 
 ## Plugin Notes
-1. State management and sharing
+1. [State management and sharing](https://github.com/ProjectMirador/research-and-demos/wiki/Shared-State)
 
 ## Proof-of-Concept Notes (in order of importance)
 1. core redux actions/store POC
