@@ -11,5 +11,5 @@ We keep notes on plugins and proof of concepts here.
 1. Two components updating from the same change to the state
 1. How to make OSD/Three.js respond functionally to state changes (obey)
 1. Reflect changes in internal state -- across paradigms (OSD, immediate mode, redux, evented-canvas) -- of components in the top-level redux state.gma
-1. How do we add multiple items into the redux state that each have their own deep state trees?
+1. [How do we add multiple items into the redux state that each have their own deep state trees?](https://github.com/ProjectMirador/research-and-demos/wiki/Deep-State-Trees-and-Normalizr)
 
