@@ -1,0 +1,1 @@
+https://github.com/reactjs/redux/issues/1171#issuecomment-167585575
