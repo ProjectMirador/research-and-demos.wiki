@@ -13,3 +13,4 @@ https://github.com/reactjs/redux/issues/1171#issuecomment-167585575
 1. OpenSeadragon requests info.json
 1. OpenSeadragon requests tiles
 1. Reacting to OSD Movement Events (zoom, pan, "animate")
+1. OSD "draw" Events ("tileDrawn", etc.)
