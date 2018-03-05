@@ -1,3 +1,10 @@
+## Redux Strategies
+There are several strategies for dealing with asynchronous processes in Redux, and the best practice seems to depend on the types of async actions needed by the application. The canonical document is: https://redux.js.org/advanced/async-actions, and the general approaches are:
+1. Just write async code (promises, await, simple requests, etc.) and in the callbacks, dispatch an action just as you would in any other action creator. It just would so happen that the action creator has some async code in it.
+1. Redux-thunk
+1. Redux-saga
+1. Wrap `dispatch` in promises
+
 https://github.com/reactjs/redux/issues/1171#issuecomment-167585575
 
 ## External Requests
