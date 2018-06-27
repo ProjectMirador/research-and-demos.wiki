@@ -10,7 +10,12 @@ We keep notes on plugins and proof of concepts here.
 - [x] [Spin up minimal core Redux store](https://github.com/ProjectMirador/research-and-demos/wiki/Minimal-Redux-Store) and write tests and reducers. We can see what falls out and use this as a basis for PoC components.
 - [x] [Test async with Redux](https://github.com/ProjectMirador/research-and-demos/wiki/Ansynchronous-actions-and-their-state)
 - [X] Wrap redux core in exportable package for view demos (umd build with export/import example, npm package, etc.)
+  - [ ] Bundle up in an npm package later
 - [ ] Simple view example that imports the redux core (react+connect, vue.js on a host web page).
+  - [x] Basic javascript
+  - [x] React
+  - [ ] Connect
+  - [ ] Vue.js
 - [ ] Two components updating from the same change to the state
 - [ ] How to make OSD/Three.js respond functionally to state changes (obey)
 - [ ] Reflect changes in internal state -- across paradigms (OSD, immediate mode, redux, evented-canvas) -- of components in the top-level redux state.gma
