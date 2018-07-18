@@ -7,6 +7,10 @@ We keep notes on plugins and proof of concepts here.
 
 ### Plugin API Integration
 ```javascript
+// "Headless" (Mirador Desktop, server-side only, mobile app)
+import {m3core} from 'mirador'
+// ... mirador desktop stuff here
+
 // React type interface
 import {Mirador, m3core} from 'mirador'
 import 'mirador-plugin-video';
@@ -27,6 +31,11 @@ return React.createElement('Mirador', plugins: [mirador-plugin-kitchen-sink]);
 
 // jQuery like Interface
 $.Mirador(id: '123334')
+
+
+// WebComponent interface
+// ... example here
+
 ```
 
 ## Proof-of-Concept Notes (in order of importance)
