@@ -5,6 +5,30 @@ We keep notes on plugins and proof of concepts here.
 ## Plugin Notes
 1. [State management and sharing](https://github.com/ProjectMirador/research-and-demos/wiki/Shared-State)
 
+### Plugin API Integration
+```javascript
+// React type interface
+import {Mirador, m3core} from 'mirador'
+import 'mirador-plugin-video';
+import 'mirador-plugin-kitchen-sink';
+
+<Mirador
+  plugins=[
+    mirador-plugin-kitchen-sink,
+    mirador-plugin-video
+  ],
+  config=config
+/>
+
+
+// React w/out webpack
+return React.createElement('Mirador', plugins: [mirador-plugin-kitchen-sink]);
+
+
+// jQuery like Interface
+$.Mirador(id: '123334')
+```
+
 ## Proof-of-Concept Notes (in order of importance)
 - [x] [Core redux actions/store POC](https://github.com/ProjectMirador/research-and-demos/wiki/Core-redux-actions-store-POC). This is [done](https://github.com/ProjectMirador/research-and-demos/tree/master/minimal_redux_poc).
 - [x] [Spin up minimal core Redux store](https://github.com/ProjectMirador/research-and-demos/wiki/Minimal-Redux-Store) and write tests and reducers. We can see what falls out and use this as a basis for PoC components.
