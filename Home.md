@@ -51,6 +51,7 @@ $.Mirador(id: '123334')
   - [ ] Vue.js
 - [x] Two components updating from the same change to the state
 - [ ] State change from child component updates multiple other child components
+- [ ] [Add basic CSS module support](https://github.com/ProjectMirador/research-and-demos/wiki/CSS-Organisation)
 - [ ] Layered CSS styling can provide a default and take an alternative theme (separate "minimal" styles needed for a component to render from more presentational styles)
 - [ ] How to make OSD/Three.js respond functionally to state changes (obey)
 - [ ] Reflect changes in internal state -- across paradigms (OSD, immediate mode, redux, evented-canvas) -- of components in the top-level redux state.gma
