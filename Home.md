@@ -49,7 +49,9 @@ $.Mirador(id: '123334')
   - [x] React
   - [ ] Connect
   - [ ] Vue.js
-- [ ] Two components updating from the same change to the state
+- [x] Two components updating from the same change to the state
+- [ ] State change from child component updates multiple other child components
+- [ ] Layered CSS styling can provide a default and take an alternative theme (separate "minimal" styles needed for a component to render from more presentational styles)
 - [ ] How to make OSD/Three.js respond functionally to state changes (obey)
 - [ ] Reflect changes in internal state -- across paradigms (OSD, immediate mode, redux, evented-canvas) -- of components in the top-level redux state.gma
 - [ ] [How do we add multiple items into the redux state that each have their own deep state trees?](https://github.com/ProjectMirador/research-and-demos/wiki/Deep-State-Trees-and-Normalizr)
