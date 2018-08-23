@@ -55,5 +55,6 @@ $.Mirador(id: '123334')
 - [ ] Layered CSS styling can provide a default and take an alternative theme (separate "minimal" styles needed for a component to render from more presentational styles)
 - [ ] How to make OSD/Three.js respond functionally to state changes (obey)
 - [ ] Reflect changes in internal state -- across paradigms (OSD, immediate mode, redux, evented-canvas) -- of components in the top-level redux state.gma
+- [x] Three.js for all the things??? looks like smallest build of 3.js we can get is ~400-500kb
 - [ ] [How do we add multiple items into the redux state that each have their own deep state trees?](https://github.com/ProjectMirador/research-and-demos/wiki/Deep-State-Trees-and-Normalizr)
 
