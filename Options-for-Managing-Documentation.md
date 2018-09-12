@@ -32,7 +32,10 @@ There are a lot of different kinds of end-users as well, so the field is large h
 - Integrated help mode/guided tour with tooltips that can be turned on?
 - Inline help?
 - Potentially some help to achieve common goals in the software, based on community liason (manuscript users, image users, etc.)
-
+## Questions
+- How do we keep hand-written documentation up-to-date or versioned?
+- What tools should we use for hand-written documentation and how should it relate to the in-source JSDoc documentation?
+- Ability to run components separately? (Storybook, etc.)
 ## Possible tools to use
 - https://github.com/mapbox/batfish
 - https://documentation.js.org/
