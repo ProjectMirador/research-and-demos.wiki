@@ -6,11 +6,13 @@ We keep notes on plugins and proof of concepts here.
 1. [State management and sharing](https://github.com/ProjectMirador/research-and-demos/wiki/Shared-State)
 
 ### Plugin API Integration
+
 ```javascript
 // "Headless" (Mirador Desktop, server-side only, mobile app)
 import {m3core} from 'mirador'
 // ... mirador desktop stuff here
-
+```
+```javascript
 // React type interface
 import {Mirador, m3core} from 'mirador'
 import 'mirador-plugin-video';
@@ -23,19 +25,19 @@ import 'mirador-plugin-kitchen-sink';
   ],
   config=config
 />
-
-
+```
+```javascript
 // React w/out webpack
 return React.createElement('Mirador', plugins: [mirador-plugin-kitchen-sink]);
-
-
+```
+```javascript
 // jQuery like Interface
 Mirador(id: '123334')
+```
 
-
+```javascript
 // WebComponent interface
 // ... example here
-
 ```
 
 ## Proof-of-Concept Notes (in order of importance)
