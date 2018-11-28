@@ -33,12 +33,12 @@ In this case, the developer must include react as a script tag on their own. Thi
 // React w/out webpack
 return React.createElement('Mirador', plugins: [mirador-plugin-kitchen-sink]);
 ```
-Vanilla JS with Jquery-esque interface
+#### Vanilla JS with Jquery-esque interface
 ```javascript
 // jQuery like Interface
 Mirador(id: '123334')
 ```
-
+#### Perhaps someone wants to use mirador inside a webcomponent
 ```javascript
 // WebComponent interface
 // ... example here
