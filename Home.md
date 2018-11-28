@@ -30,7 +30,7 @@ return React.createElement('Mirador', plugins: [mirador-plugin-kitchen-sink]);
 
 
 // jQuery like Interface
-$.Mirador(id: '123334')
+Mirador(id: '123334')
 
 
 // WebComponent interface
