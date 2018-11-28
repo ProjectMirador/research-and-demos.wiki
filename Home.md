@@ -5,13 +5,14 @@ We keep notes on plugins and proof of concepts here.
 ## Plugin Notes
 1. [State management and sharing](https://github.com/ProjectMirador/research-and-demos/wiki/Shared-State)
 
-### Plugin API Integration
-
+### Plugin API Integration for different rendering contexts
+#### Desktop/node app
 ```javascript
 // "Headless" (Mirador Desktop, server-side only, mobile app)
 import {m3core} from 'mirador'
 // ... mirador desktop stuff here
 ```
+#### Parent/host react app using webpack or another build system
 ```javascript
 // React type interface
 import {Mirador, m3core} from 'mirador'
@@ -26,10 +27,13 @@ import 'mirador-plugin-kitchen-sink';
   config=config
 />
 ```
+#### React host/parent app in jsfiddle or webpage
+In this case, the developer must include react as a script tag on their own. This has implications for how plugins export themselves to be used in these other environments.
 ```javascript
 // React w/out webpack
 return React.createElement('Mirador', plugins: [mirador-plugin-kitchen-sink]);
 ```
+Vanilla JS with Jquery-esque interface
 ```javascript
 // jQuery like Interface
 Mirador(id: '123334')
