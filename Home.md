@@ -3,7 +3,7 @@
 We keep notes on plugins and proof of concepts here.
 
 ### Rendering or Deployment Contexts (distinct package types)
-[known consuming contexts]()
+[known consuming contexts](https://github.com/ProjectMirador/research-and-demos/wiki/Known-Mirador-Consumer-Contexts)
 #### Desktop/node app
 ```javascript
 // "Headless" (Mirador Desktop, server-side only, mobile app)
