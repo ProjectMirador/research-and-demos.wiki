@@ -34,7 +34,7 @@ return React.createElement('Mirador', plugins: [mirador-plugin-kitchen-sink]);
 #### Vanilla JS with Jquery-esque interface
 ```javascript
 // jQuery like Interface
-Mirador(id: '123334')
+Mirador.viewer(id: '123334')
 ```
 
 ## Plugin Notes
