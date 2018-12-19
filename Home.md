@@ -2,10 +2,8 @@
 
 We keep notes on plugins and proof of concepts here.
 
-## Plugin Notes
-1. [State management and sharing](https://github.com/ProjectMirador/research-and-demos/wiki/Shared-State)
-
-### Plugin API Integration for different rendering contexts
+### Rendering or Deployment Contexts (distinct package types)
+[known consuming contexts]()
 #### Desktop/node app
 ```javascript
 // "Headless" (Mirador Desktop, server-side only, mobile app)
@@ -38,11 +36,11 @@ return React.createElement('Mirador', plugins: [mirador-plugin-kitchen-sink]);
 // jQuery like Interface
 Mirador(id: '123334')
 ```
-#### Perhaps someone wants to use mirador inside a webcomponent
-```javascript
-// WebComponent interface
-// ... example here
-```
+
+## Plugin Notes
+1. [State management and sharing](https://github.com/ProjectMirador/research-and-demos/wiki/Shared-State)
+
+### Plugin API Integration for different rendering contexts
 
 ## Proof-of-Concept Notes (in order of importance)
 - [x] [Core redux actions/store POC](https://github.com/ProjectMirador/research-and-demos/wiki/Core-redux-actions-store-POC). This is [done](https://github.com/ProjectMirador/research-and-demos/tree/master/minimal_redux_poc).
