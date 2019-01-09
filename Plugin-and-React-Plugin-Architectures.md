@@ -17,5 +17,5 @@ This codebase https://github.com/nylas/nylas-mail/tree/master/packages/client-ap
 ## Draft JS
 React based extensible text editor by Facebook https://github.com/facebook/draft-js . There is an additional GitHub org just about plugins: https://github.com/draft-js-plugins/draft-js-plugins
 
-
+https://medium.com/@dschnr/better-reusable-react-components-with-the-overrides-pattern-9eca2339f646
 
