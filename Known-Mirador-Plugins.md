@@ -1,5 +1,5 @@
 # Plugins
-https://github.com/ProjectMirador/mirador-awesome#plugins
+https://github.com/ProjectMirador/mirador-awesome#plugins  
 Download Menu  
 Canvas Ruler  
 Keyboard Controls  
